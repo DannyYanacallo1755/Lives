@@ -241,7 +241,7 @@ class _LiveStreamBroadcastingPageState extends State<LiveStreamBroadcastingPage>
     );
   }
 
-  void _onStartStopPressed() {
+  void _onStartStopPressed() { 
     if (_isStreaming) {
       // Stop streaming
       context.read<WebRTCBloc>().add(
