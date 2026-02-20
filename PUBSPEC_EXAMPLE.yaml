@@ -1,0 +1,83 @@
+# EJEMPLO: pubspec.yaml para tu nuevo proyecto
+
+name: live_stream_app
+description: Aplicación profesional de live streaming con WebRTC
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # WebRTC - Tu fork custom
+  # IMPORTANTE: Ajusta la ruta según donde esté tu fork
+  flutter_webrtc:
+    path: ../plugins/flutter_webrtc_custom
+
+  # State Management
+  flutter_bloc: ^8.1.3
+  bloc: ^8.1.2
+  equatable: ^2.0.5
+
+  # Dependency Injection
+  get_it: ^7.6.4
+
+  # HTTP Client
+  dio: ^5.3.3
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Logging
+  logger: ^2.0.2
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  mockito: ^5.4.2
+  bloc_test: ^9.1.4
+
+flutter:
+  uses-material-design: true
+
+  # Si tienes assets (opcional)
+  # assets:
+  #   - assets/icons/
+  #   - assets/animations/
+
+# CONFIGURACIÓN ADICIONAL RECOMENDADA
+
+# analysis_options.yaml
+# include: package:flutter_lints/flutter.yaml
+# 
+# linter:
+#   rules:
+#     prefer_const_constructors: true
+#     prefer_const_literals_to_create_immutables: true
+#     avoid_print: true
+#     prefer_single_quotes: true
+
+# ==========================================
+# PERMISOS REQUERIDOS
+# ==========================================
+
+# Android (android/app/src/main/AndroidManifest.xml):
+# <uses-permission android:name="android.permission.CAMERA" />
+# <uses-permission android:name="android.permission.RECORD_AUDIO" />
+# <uses-permission android:name="android.permission.INTERNET" />
+# <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+# <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+# iOS (ios/Runner/Info.plist):
+# <key>NSCameraUsageDescription</key>
+# <string>Necesitamos acceso a tu cámara para transmitir en vivo</string>
+# <key>NSMicrophoneUsageDescription</key>
+# <string>Necesitamos acceso a tu micrófono para transmitir audio</string>
